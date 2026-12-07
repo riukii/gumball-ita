@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-04",
+  "updated": "2026-12-07",
   "shows": [
     {
       "tmdbId": 37606,
@@ -857,7 +857,7 @@
           "season": 4,
           "episode": 26,
           "title": "Cos'è l'amore?",
-          "thumb": "https://image.tmdb.org/t/p/w300/yBKMbGEK2AsmhDT9DDBoM9tIsnw.jpg"
+          "thumb": "https://image.tmdb.org/t/p/w300/r4cm8OPSKQ492l4h4nu2VzntBCY.jpg"
         },
         {
           "season": 4,
@@ -1445,7 +1445,7 @@
           "season": 6,
           "episode": 44,
           "title": "La scuola trasformata",
-          "thumb": "https://image.tmdb.org/t/p/w300/8kwYeC5t8Sbo0WxxD9m2t6RUoMa.jpg"
+          "thumb": "https://image.tmdb.org/t/p/w300/lsbkwpxO4u6l6izlqzC981UxKU7.jpg"
         }
       ]
     },
@@ -1607,7 +1607,7 @@
         {
           "season": 2,
           "episode": 6,
-          "title": "Il cheapmas",
+          "title": "Il Dozzinatale",
           "thumb": "https://image.tmdb.org/t/p/w300/oCSePPe1FnhzfIE41qxD3P8SkEu.jpg"
         },
         {
